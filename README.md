@@ -31,11 +31,11 @@ Peak hour adds RM2.00 and heavy rain adds RM2.00. Zones: Nearby (up to 5 km), St
 Unit tests are in `FeeCalculatorTest` and cover the normal, boundary and invalid cases.
 
 ## Screenshots
-![Calculator](screenshots/calculator.png)
-![Result](screenshots/result.png)
-![Error](screenshots/error.png)
-![Saved quote](screenshots/saved-quote.png)
-![About](screenshots/about.png)
+![Calculator](screenshots/calculator.jpg)
+![Result](screenshots/result.jpg)
+![Error](screenshots/error.jpg)
+![Saved quote](screenshots/saved-quote.jpg)
+![About](screenshots/about.jpg)
 ![Tests passed](screenshots/tests-passed.png)
 
 ## Tech
