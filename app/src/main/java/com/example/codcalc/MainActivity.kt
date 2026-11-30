@@ -12,6 +12,7 @@ import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate
 import java.util.Locale
+import android.widget.Toast
 
 class MainActivity : AppCompatActivity() {
 
@@ -100,7 +101,20 @@ class MainActivity : AppCompatActivity() {
         tvNote.text = result.recommendation
         cardResult.visibility = View.VISIBLE
 
-        // TODO Step 5: save this result with SharedPreferences
+        QuoteStorage.save(
+            this,
+            SavedQuote(
+                distanceKm = distance!!,
+                subtotal = subtotal!!,
+                vehicle = if (vehicle == Vehicle.CAR) "Car" else "Motorcycle",
+                deliveryFee = result.deliveryFee,
+                grandTotal = result.grandTotal,
+                zone = result.zone,
+                freeDelivery = result.freeDelivery,
+                timestamp = System.currentTimeMillis()
+            )
+        )
+        Toast.makeText(this, "Quote saved", Toast.LENGTH_SHORT).show()
     }
 
     private fun onReset() {
